@@ -1,4 +1,4 @@
-# TryHeartMe — TryHackMe Challenge
+# TryHeartMe - TryHackMe Challenge
 
 A repository documenting my solution for the **TryHeartMe** web exploitation challenge from TryHackMe's **Love at First Breach 2026** event.
 
