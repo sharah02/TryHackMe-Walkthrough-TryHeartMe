@@ -23,7 +23,7 @@
 
 ### Step 1: Start the Lab Environment & Access the Target
 1. **Environment Setup:** Launch the **TryHeartMe** room on TryHackMe and start both the **AttackBox** (`10.49.158.131`) and the target **Lab Machine** (`10.49.150.251`).
-2. **Objective:** Review the Task 1 briefing from Chief Inspector Valentine—find a way to unlock and purchase the hidden **ValenFlag** item inside the TryHeartMe Valentines Shop (`http://10.49.150.251:5000`).
+2. **Objective:** Review the Task 1 briefing from Chief Inspector Valentine, find a way to unlock and purchase the hidden **ValenFlag** item inside the TryHeartMe Valentines Shop (`http://10.49.150.251:5000`).
 
 ![image alt](https://github.com/sharah02/TryHackMe-Walkthrough-TryHeartMe/blob/fae487cb228cf1567586d3ca10887e8396d1c623/Picture11.jpg)
 
